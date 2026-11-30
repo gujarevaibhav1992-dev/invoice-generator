@@ -1,0 +1,8 @@
+client_id,description,quantity,unit_price
+C001,Web scraper for competitor prices (setup),1,15000
+C001,Monthly maintenance,2,2500
+C002,Google Sheets order automation,1,8000
+C002,Training session (hours),2,1200
+C003,Shipment tracking dashboard,1,22000
+C003,Data cleanup script,1,4500
+C003,Support hours,3,1000
